@@ -1,0 +1,382 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    margin: auto;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0px 15px;
+}
+
+.header {
+    width: 100%;
+    float: left;
+    box-shadow: 0px 0px 3px 1px #00000052;
+    padding: 10px 0px;
+}
+
+.header .main {
+    width: 100%;
+    float: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header .main .logo {
+    height: 30px;
+}
+
+.header .main img {
+    width: 150px;
+}
+
+.header .main ul.menu {
+    display: flex;
+    gap: 35px;
+}
+
+.header .main ul li {
+    list-style: none;
+}
+
+.header .main ul a {
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.5s;
+}
+
+.header .main ul a:hover {
+    color: red;
+}
+
+button {
+    cursor: pointer;
+    background: transparent;
+    padding: 10px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 5px;
+    color: red;
+    transition: 0.5s;
+    border: 1px solid red;
+}
+
+button:hover {
+    background: red;
+    color: white;
+}
+
+.banner {
+    width: 100%;
+    float: left;
+    background-image: url(../images/car.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.banner .main {
+    padding: 80px 0px;
+}
+
+.banner h3 {
+    color: #fe2d3c;
+    font-size: 12px;
+    font-weight: 400;
+    background-color: #ffffff3d;
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 50px;
+}
+
+.banner h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: 600;
+    max-width: 480px;
+    line-height: 1.3;
+    padding-top: 70px;
+}
+
+.banner h1 span {
+    color: #fe2d3c;
+}
+
+.banner p {
+    font-size: 14px;
+    color: white;
+    max-width: 470px;
+    line-height: 1.8;
+    padding-top: 25px;
+    padding-bottom: 40px;
+}
+
+.banner button {
+    background-color: #fe2d3c;
+    border-radius: 50px;
+    padding: 15px 40px;
+    transition: 0.5s;
+}
+
+.banner button:hover {
+    background-color: white;
+    border-radius: 50px;
+    padding: 15px 40px;
+}
+
+.banner button a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.banner button:hover a {
+    color: #fe2d3c;
+}
+
+.cars {
+    width: 100%;
+    float: left;
+}
+
+.cars .top {
+    width: 100%;
+    float: left;
+    text-align: center;
+    padding: 60px;
+}
+
+.cars .top p {
+    background-color: #fe2d3c2b;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 12px;
+    color: red;
+}
+
+.cars .top h1 {
+    font-size: 41px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.cars .boxs {
+    width: 33.33%;
+    float: left;
+    padding: 15px;
+}
+
+.cars .boxs .box {
+    width: 100%;
+    float: left;
+    box-shadow: 0px 0px 3px 1px lightgray;
+    border-radius: 8px;
+    padding: 18px;
+
+}
+
+.cars .boxs .box .pic {
+    width: 100%;
+    float: left;
+    overflow: clip;
+    border-radius: 10px;
+    max-height: 228px;
+}
+
+.cars .boxs .box .rate {
+    width: 100%;
+    float: left;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+
+.cars .boxs .box .rate h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.cars .boxs .box .rate p {
+    font-size: 12px;
+    border: 1px solid darkgray;
+    border-radius: 50px;
+    padding: 5px 10px;
+}
+
+.cars .boxs .box p {
+    font-size: 14px;
+    max-width: 320px;
+    padding-bottom: 15px;
+}
+
+.cars .boxs .box .detail {
+    width: 100%;
+    float: left;
+    border-top: 1px solid lightgray;
+    padding-top: 10px;
+}
+
+.cars .boxs .box .detail ul li {
+    list-style: none;
+    margin-bottom: 3px;
+}
+
+.cars .boxs .box .detail ul li a {
+    text-decoration: none;
+    color: #050505;
+    font-size: 14px;
+}
+
+.cars .boxs .box .detail ul li a i {
+    color: red;
+    margin-right: 7px;
+}
+
+i.fa.fa-user {
+    font-size: 18px;
+}
+
+.cars .boxs .box .detail button {
+    cursor: pointer;
+    background: transparent;
+    padding: 10px 121px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 5px;
+    color: black;
+    transition: 0.5s;
+    border: 1.5px solid black;
+    margin-top: 20px;
+}
+
+.cars .boxs .box .detail button:hover {
+    color: white;
+    background-color: red;
+    border: 1.5px solid red;
+}
+
+.about {
+    width: 100%;
+    float: left;
+    background-color: red;
+    padding: 60px 0px;
+    margin-top: 50px;
+}
+
+.about .main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about h1 {
+    color: white;
+    font-size: 40px;
+    max-width: 530px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.about p {
+    color: white;
+    font-size: 15px;
+    max-width: 710px;
+    padding-top: 15px;
+    line-height: 1.8;
+}
+
+.about .con h2 {
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.about .con h2 i {
+    margin-right: 10px;
+}
+
+.about .con {
+    display: inline-block;
+
+}
+
+.about button {
+    cursor: pointer;
+    background: black;
+    padding: 15px 35px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 50px;
+    color: #ffffff;
+    transition: 0.5s;
+    margin-left: 50px;
+}
+
+.about button:hover {
+    background-color: white;
+    color: red;
+}
+
+.Contact {
+    width: 100%;
+    float: left;
+    background-color: white;
+    padding: 50px 0px;
+}
+.Contact .main{
+    display: flex;
+    align-items: center;
+
+}
+.Contact h2 {
+    color: #fe2d3c;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #ff000024;
+    display: inline-block;
+    padding: 9px 24px;
+    border-radius: 50px;
+}
+
+.Contact h1 {
+    font-size: 38px;
+    max-width: 500px;
+    line-height: 1.3;
+    font-weight: 600;
+    padding: 30px 0px;
+}
+
+.Contact p {
+    font-size: 15px;
+    max-width: 602px;
+    line-height: 1.5;
+    color: #262626;
+    padding-bottom: 15px;
+}
+
+.Contact .rr {
+    padding-bottom: 50px;
+}
+
+.Contact button {
+    background-color: #fe2d3c;
+    border-radius: 50px;
+    padding: 15px 40px;
+    transition: 0.5s;
+}
+
+.Contact button a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
