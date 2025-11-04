@@ -1,0 +1,524 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    margin: 0;
+    font-family: "Kumbh Sans", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.your-class {
+    width: 100%;
+    float: left;
+}
+
+.your-class .slick-prev {
+    left: 0;
+    background: #4b4b4b73;
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.your-class .slick-prev:before {
+    content: '\f104';
+    font-family: fontawesome;
+}
+
+.your-class .slick-next {
+    right: 0;
+    background: #4b4b4b73;
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.your-class .slick-next:before {
+    content: '\f105';
+    font-family: fontawesome;
+}
+
+.photo1 h1 {
+    position: absolute;
+    top: 50px;
+    color: white;
+    max-width: 300px;
+    left: 1481px;
+    font-size: 43px;
+    line-height: 1.2;
+
+}
+
+.photo1 p {
+    position: absolute;
+    top: 223px;
+    color: white;
+    max-width: 547px;
+    left: 1481px;
+    font-family: "Merriweather", serif;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.photo1 .win button {
+    position: absolute;
+    top: 327px;
+    left: 1481px;
+    color: white;
+    background-color: red;
+    border: none;
+    padding: 8px;
+
+}
+
+.photo1 .mac button {
+    position: absolute;
+    top: 327px;
+    left: 1615px;
+    color: white;
+    background-color: green;
+    border: none;
+    padding: 8px;
+
+}
+
+.abcd {
+    width: 100%;
+    float: left;
+    background-color: rgb(0, 0, 59);
+}
+
+.abcd .pic {
+    width: 50%;
+    float: left;
+    padding: 150px;
+}
+
+.abcd .pic img {
+    width: 100%;
+    float: left;
+}
+
+.abcd .text {
+    width: 50%;
+    float: left;
+}
+
+.abcd .text h1 {
+    color: white;
+    margin-top: 190px;
+    font-size: 32px;
+}
+
+.abcd .text p {
+    color: white;
+    max-width: 381px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.abcd .text button {
+    background: none;
+    border: none;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    margin-top: 23px;
+}
+
+.abcd .slick-prev {
+    top: 450px;
+    left: 962px;
+    /* background: #dfdfdf73; */
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.abcd .slick-prev:before {
+    content: '\f104';
+    font-family: fontawesome;
+}
+
+.abcd .slick-next {
+    top: 450px;
+    right: 213px;
+    /* background: #dfdfdf73; */
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.abcd .slick-next:before {
+    content: '\f105';
+    font-family: fontawesome;
+}
+
+.banner {
+    width: 100%;
+    float: left;
+}
+
+.banner .text {
+    width: 100%;
+    float: left;
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+    float: left;
+    height: 500px;
+}
+
+.banner .text h1 {
+    position: absolute;
+    top: 100px;
+    color: white;
+    max-width: 300px;
+    left: 150px;
+    font-size: 43px;
+    line-height: 1.2;
+}
+
+.banner .text p {
+    position: absolute;
+    top: 263px;
+    color: white;
+    max-width: 547px;
+    left: 150px;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.banner .text button {
+    position: absolute;
+    top: 378px;
+    left: 150px;
+    color: white;
+    background-color: #0617a5;
+    border: none;
+    border-radius: 50px;
+    height: 40px;
+    width: 120px;
+
+}
+
+.banner .slick-prev {
+
+    top: 250px;
+    left: 10px;
+    background: #dfdfdf73;
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.banner .slick-prev:before {
+    content: '\f104';
+    font-family: fontawesome;
+}
+
+.banner .slick-next {
+    top: 250px;
+    right: 10px;
+    background: #dfdfdf73;
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.banner .slick-next:before {
+    content: '\f105';
+    font-family: fontawesome;
+}
+
+.banner .slick-dots li button:before {
+    font-size: 40px;
+    opacity: 1;
+    display: none;
+    color: white;
+}
+
+.banner .slick-dots {
+    bottom: 10px;
+}
+
+.banner .slick-dots li.slick-active {
+    background-color: green;
+    width: 60px;
+}
+
+.banner .slick-dots li {
+    background-color: red;
+    border-radius: 50px;
+    transition: 0.4s;
+}
+
+
+.banner1 {
+    width: 100%;
+    float: left;
+    background-color: aqua;
+}
+
+.banner1 .boxs .box .matter {
+    width: 100%;
+    float: left;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    height: 280px;
+}
+
+.banner1 .boxs .box {
+    width: 33%;
+    float: left;
+    padding: 38px;
+
+}
+
+.banner1 .boxs .box .photo {
+    width: 100%;
+    float: left;
+}
+
+.banner1 .boxs .box .photo img {
+    width: 18%;
+    float: left;
+    border-radius: 74px;
+    height: 62px;
+    margin-left: 144px;
+    width: 18%;
+    float: left;
+    border-radius: 74px;
+    height: 62px;
+    margin-left: 144px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    ;
+}
+
+.banner1 .boxs .box h1 {
+    color: aqua;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+.banner1 .boxs .box h6 {
+    color: #a5a5a5;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 5px;
+    margin-bottom: 3px;
+
+}
+
+.banner1 .boxs .box p {
+    max-width: 341px;
+    color: #101010;
+    font-weight: 300;
+    margin-top: 20px;
+
+}
+
+.banner1 .boxs .slick-prev {
+
+    top: 250px;
+    left: 10px;
+    background: #00000096;
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.banner1 .boxs .slick-prev:before {
+    content: '\f104';
+    font-family: fontawesome;
+}
+
+.banner1 .boxs .slick-next {
+    top: 250px;
+    right: 10px;
+    background: #00000096;
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.banner1 .slick-next:before {
+    content: '\f105';
+    font-family: fontawesome;
+}
+
+.banner1 .boxs .slick-dots li.slick-active {
+    background-color: rgb(255, 255, 255);
+    width: 20px;
+}
+
+.banner1 .boxs .slick-dots li {
+    background-color: rgb(0, 0, 0);
+    border-radius: 50px;
+    transition: 0.4s;
+    width: 10px;
+    height: 10px;
+}
+
+.slick-dots li.slick-active button:before {
+    color: white;
+}
+
+.slick-dots li button:before {
+    top: -5px;
+    color: black;
+}
+
+.slick-slide {
+    opacity: 0.8;
+}
+
+.slick-current {
+    opacity: 1;
+}
+
+.banner2 {
+    width: 100%;
+    float: left;
+    background-color: aliceblue;
+    padding: 15px;
+}
+
+.banner2 .boxsss {
+    width: 33.33%;
+    float: left;
+    padding: 10px;
+}
+
+.banner2 .boxsss .box {
+    width: 100%;
+    float: left;
+    background-color: white;
+    border-radius: 5px;
+    text-align: center;
+    position: relative;
+    height: 250px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+
+}
+
+.banner2 .boxs .box .text {
+    width: 100%;
+    float: left;
+}
+
+.banner2 .boxsss .box .text p {
+    font-weight: 300;
+    max-width: 349px;
+    line-height: 1.5;
+    font-size: 15px;
+    margin-left: 20px;
+
+}
+
+.banner2 .boxsss .box .text i.fa {
+    font-size: 60px;
+    color: #dededee0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.banner2 .boxsss .box .pic {
+    width: 100%;
+    float: left;
+    position: absolute;
+}
+
+.banner2 .boxsss .box .pic img {
+    width: 70px;
+    float: left;
+    border-radius: 52px;
+    height: 70px;
+    margin-left: 150px;
+    margin-top: 21px;
+}
+
+.banner2 .slick-prev {
+    top: 250px;
+    left: 10px;
+    background: #00000096;
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.banner2 .slick-prev:before {
+    content: '\f104';
+    font-family: fontawesome;
+}
+.banner2 .slick-next {
+    top: 250px;
+    right: 10px;
+    background: #00000096;
+    z-index: 9;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.banner2 .slick-next:before {
+    content: '\f105';
+    font-family: fontawesome;
+}
+.banner2 .slick-dots li.slick-active {
+    background-color: rgb(255, 18, 18);
+    width: 20px;
+}
+
+.banner2 .slick-dots li {
+    background-color: rgb(0, 0, 0);
+    border-radius: 50px;
+    transition: 0.4s;
+    width: 10px;
+    height: 10px;
+}
+
+.slick-dots li.slick-active button:before {
+    color: rgb(255, 0, 0);
+}
+
+.slick-dots li button:before {
+    top: -5px;
+    color: black;
+}
+
+.banner2 .slick-current .box {
+    background-color: #5baaff;
+    color: white;
+    width: 437px;
+    top: -39px;
+    left: -40px;
+    z-index: 9;
+    padding-left: 33px;
+}
